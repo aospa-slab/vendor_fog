@@ -6,6 +6,7 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/fog
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/fog/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc \
     vendor/xiaomi/fog/proprietary/recovery/root/vendor/firmware/Conf_MultipleTest.ini:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/Conf_MultipleTest.ini \
     vendor/xiaomi/fog/proprietary/recovery/root/vendor/firmware/focaltech_ts_fw_xinli.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech_ts_fw_xinli.bin \
     vendor/xiaomi/fog/proprietary/recovery/root/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/novatek_ts_fw.bin \
@@ -485,6 +486,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/fog/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
+    displayfeature.default \
+    vendor.xiaomi.hardware.displayfeature@1.0-impl \
+    libdisplayfeature \
+    libdisplayfeatureservice \
+    displayfeature \
+    vendor.xiaomi.hardware.displayfeature@1.0-service \
     eglSubDriverAndroid \
     libEGL_adreno \
     libGLESv1_CM_adreno \
