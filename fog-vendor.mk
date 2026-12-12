@@ -674,7 +674,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.btconfigstore@2.0-impl \
     vendor.qti.hardware.capabilityconfigstore@1.0-impl \
     vendor.qti.hardware.fm@1.0-impl \
-    vendor.qti.hardware.qccvndhal@1.0-impl \
     vendor.qti.hardware.qseecom@1.0-impl \
     vendor.qti.hardware.qteeconnector@1.0-impl \
     vendor.qti.hardware.sensorscalibrate@1.0-impl \
@@ -707,7 +706,6 @@ PRODUCT_PACKAGES += \
     libSuperSensorCPU \
     libaidenoiser \
     libanc_dc_base \
-    libaoa \
     libarcsoft_beautyshot \
     libarcsoft_dualcam_refocus_image \
     libarcsoft_hdr_detection \
@@ -740,8 +738,6 @@ PRODUCT_PACKAGES += \
     libcamxswprocessalgo \
     libcamxtintlessalgo \
     libcapiv2svarnn \
-    libcdfw \
-    libcdfw_remote_api \
     libchilog \
     libcne \
     libcneapiclient \
@@ -749,7 +745,6 @@ PRODUCT_PACKAGES += \
     libcom.qti.chinodeutils \
     libconfigdb \
     libcpion \
-    libdataitems \
     libdisp-aba \
     libdisplayqos \
     libdisplayskuutils \
@@ -760,38 +755,25 @@ PRODUCT_PACKAGES += \
     libdrmtime \
     libdsi_netctrl \
     libdsutils \
-    libgdtap \
     libgeofencing \
     libgnss \
-    libgnsspps \
     libgps.utils \
     libhdr_tm \
     libidl \
     libipebpsstriping \
-    libizat_client_api \
-    libizat_core \
     libjnihelper \
     libjpege \
     libkeymasterdeviceutils \
     libkeymasterprovision \
     libkeymasterutils \
-    liblbs_core \
-    libloc_api_v02 \
-    libloc_api_wds \
     libloc_core \
-    libloc_socket \
     liblocation_api \
-    liblocationservice \
-    liblocationservice_glue \
-    liblowi_client \
-    liblowi_wifihal \
     liblqe \
     libmctfengine_stub \
     libmdmdetect \
     libmialgoengine \
     libmibokeh_712 \
     libminkdescriptor \
-    libminksocket \
     libmmcamera_cac3 \
     libmmcamera_faceproc \
     libmmcamera_faceproc2 \
@@ -815,13 +797,11 @@ PRODUCT_PACKAGES += \
     libperipheral_client \
     libpn557_fw \
     libqcbor \
-    libqcc_file_agent \
     libqcci_legacy \
     libqcmaputils \
     libqcrilFramework \
     libqcrildatactl \
     libqdi \
-    libqdma_file_agent \
     libqdp \
     libqisl \
     libqmi \
@@ -857,7 +837,6 @@ PRODUCT_PACKAGES += \
     libsensorslog \
     libsettings \
     libsl_fp_impl \
-    libslimclient \
     libsns_device_mode_stub \
     libsns_fastRPC_util \
     libsns_low_lat_stream_stub \
@@ -871,7 +850,6 @@ PRODUCT_PACKAGES += \
     libssc_default_listener \
     libssd \
     libswregistrationalgo \
-    libsynergy_loc_api \
     libsystem_health_mon \
     libtfestriping \
     libtime_genoff \
@@ -890,7 +868,6 @@ PRODUCT_PACKAGES += \
     libxmi_high_dynamic_range \
     libxml \
     libxml2_vendor \
-    libxtadapter \
     libxtwifi_server_protocol \
     libxtwifi_server_protocol_uri_v3 \
     libwvdrmengine \
@@ -907,14 +884,7 @@ PRODUCT_PACKAGES += \
     vendor.display.postproc@1.0 \
     vendor.qti.esepowermanager@1.0 \
     vendor.qti.esepowermanager@1.1 \
-    vendor.qti.gnss@1.0 \
-    vendor.qti.gnss@1.1 \
-    vendor.qti.gnss@1.2 \
-    vendor.qti.gnss@2.0 \
-    vendor.qti.gnss@2.1 \
-    vendor.qti.gnss@3.0 \
     vendor.qti.gnss@4.0-service \
-    vendor.qti.gnss@4.0 \
     vendor.qti.hardware.alarm@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
@@ -924,7 +894,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.fingerprint@1.0 \
     vendor.qti.hardware.fm@1.0_vendor \
     vendor.qti.hardware.qccsyshal@1.0 \
-    vendor.qti.hardware.qccvndhal@1.0-halimpl \
     vendor.qti.hardware.qccvndhal@1.0 \
     vendor.qti.hardware.qseecom@1.0 \
     vendor.qti.hardware.qteeconnector@1.0 \
@@ -1003,7 +972,6 @@ PRODUCT_PACKAGES += \
     vendor.display.color@1.0-service \
     vendor.qti.hardware.alarm@1.0-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
-    vendor.qti.hardware.qccvndhal@1.0-service \
     vendor.qti.hardware.qseecom@1.0-service \
     vendor.qti.hardware.qteeconnector@1.0-service \
     vendor.qti.hardware.sensorscalibrate@1.0-service \
@@ -1019,10 +987,7 @@ PRODUCT_PACKAGES += \
     init.qti.chg_policy \
     irsc_util \
     ks \
-    loc_launcher \
-    lowi-server \
     mi_thermald \
-    mlid \
     netmgrd \
     pd-mapper \
     pm-proxy \
@@ -1038,14 +1003,11 @@ PRODUCT_PACKAGES += \
     qti \
     rmt_storage \
     sensors.qti \
-    slim_daemon \
     sscrpcd \
     ssgtzd \
     tftp_server \
     time_daemon \
     vendor.qti.qspmhal@1.0-service \
-    xtra-daemon \
-    xtwifi-client \
     xtwifi-inet-agent \
 
 PRODUCT_PACKAGES += \
