@@ -884,8 +884,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.tui_comm@1.0 \
     vendor.qti.imsrtpservice@3.0-service-Impl \
     vendor.qti.imsrtpservice@3.0_vendor \
-    vendor.qti.qspmhal@1.0-impl \
-    vendor.qti.qspmhal@1.0 \
     vendor.silead.hardware.fingerprintext@1.0 \
     vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDADV_Encoder_so \
     vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDAD_Speech_Decoder_so \
@@ -983,7 +981,6 @@ PRODUCT_PACKAGES += \
     ssgtzd \
     tftp_server \
     time_daemon \
-    vendor.qti.qspmhal@1.0-service \
     xtwifi-inet-agent \
 
 PRODUCT_PACKAGES += \
