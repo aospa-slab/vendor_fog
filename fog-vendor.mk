@@ -915,8 +915,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_misound_karaokemix_res_bin \
     vendor_lib_rfsa_adsp_misound_res_headphone_bin \
     vendor_lib_rfsa_adsp_misound_res_spk_bin \
-    libmmosal \
-    libmmparser_lite \
     fm_helium \
     libfm-hci \
     libimscamera_jni \
