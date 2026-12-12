@@ -530,8 +530,6 @@ PRODUCT_PACKAGES += \
     libsysmon_cdsp_skel \
     libthermalclient \
     vendor.qti.hardware.dsp@1.0 \
-    vendor.qti.hardware.vpp@1.1 \
-    vendor.qti.hardware.vpp@1.2 \
     btaudio_offload_if \
     audio.bluetooth_qti.default \
     audio.primary.bengal \
@@ -556,7 +554,6 @@ PRODUCT_PACKAGES += \
     libcomprcapture \
     libdrc \
     libexthwplugin \
-    libfastcrc \
     libgcs-calwrapper \
     libgcs-ipc \
     libgcs-osal \
