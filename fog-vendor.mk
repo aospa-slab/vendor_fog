@@ -743,8 +743,6 @@ PRODUCT_PACKAGES += \
     libconfigdb \
     libcpion \
     libdisp-aba \
-    libdisplayqos \
-    libdisplayskuutils \
     libdpmqmihal \
     libdpp_manager \
     libdpps \
@@ -755,7 +753,6 @@ PRODUCT_PACKAGES += \
     libgeofencing \
     libgnss \
     libgps.utils \
-    libhdr_tm \
     libidl \
     libipebpsstriping \
     libjnihelper \
@@ -810,8 +807,6 @@ PRODUCT_PACKAGES += \
     libqmi_encdec \
     libqmi_legacy \
     libqmiservices \
-    libqrtr \
-    libqseed3 \
     libqsocket \
     libqtikeymaster4 \
     librcc \
@@ -823,11 +818,6 @@ PRODUCT_PACKAGES += \
     librilqmiservices \
     librpmb \
     libsdk_sr \
-    libsdm-color \
-    libsdm-colormgr-algo \
-    libsdm-diag \
-    libsdm-disp-vndapis \
-    libsdmextension \
     libsecureui \
     libsecureui_svcsock \
     libsensorcal \
@@ -850,7 +840,6 @@ PRODUCT_PACKAGES += \
     libsystem_health_mon \
     libtfestriping \
     libtime_genoff \
-    libtinyxml2_1 \
     libtrustedapploader \
     libtzdrmgenprov \
     libwa_depth \
