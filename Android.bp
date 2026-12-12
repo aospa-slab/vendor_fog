@@ -4,20 +4,17 @@
 
 soong_namespace {
     imports: [
-        "device/xiaomi/fog",
-        "hardware/google/interfaces",
-        "hardware/google/pixel",
-        "hardware/lineage/interfaces/power-libperfmgr",
-        "hardware/qcom-caf/bootctrl",
-        "hardware/qcom-caf/common/libqti-perfd-client",
-        "hardware/qcom-caf/sm8250",
-        "hardware/qcom-caf/wlan",
+        "device/xiaomi/fog", 
         "hardware/xiaomi",
-        "vendor/qcom/opensource/commonsys/display",
-        "vendor/qcom/opensource/commonsys-intf/display",
-        "vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um",
-        "vendor/qcom/opensource/dataservices",
-        "vendor/qcom/opensource/display",
+        "vendor/qcom/common/system/telephony",
+        "vendor/qcom/common/vendor/display/4.19",
+        "vendor/qcom/common/vendor/gps-legacy",
+        "vendor/qcom/common/vendor/media/legacy",
+        "vendor/qcom/common/system/display",
+        "vendor/qcom/common/system/gps",
+        "vendor/qcom/common/vendor/perf",
+        "vendor/qcom/common/vendor/display",
+        "vendor/qcom/common/vendor/wlan-legacy",
     ],
 }
 
