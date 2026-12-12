@@ -532,7 +532,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.dsp@1.0 \
     btaudio_offload_if \
     audio.bluetooth_qti.default \
-    audio.primary.bengal \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
     vendor.qti.hardware.bluetooth_audio@2.1-impl \
     liba2dpoffload \
