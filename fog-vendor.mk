@@ -534,7 +534,6 @@ PRODUCT_PACKAGES += \
     audio.bluetooth_qti.default \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
     vendor.qti.hardware.bluetooth_audio@2.1-impl \
-    liba2dpoffload \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -546,27 +545,17 @@ PRODUCT_PACKAGES += \
     libaudioalsa \
     libaudioconfigstore \
     libaudioparsers \
-    libbatterylistener \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
-    libcirrusspkrprot \
-    libcomprcapture \
     libdrc \
-    libexthwplugin \
     libgcs-calwrapper \
     libgcs-ipc \
     libgcs-osal \
     libgcs \
-    libhdmiedid \
-    libhdmipassthru \
-    libhfp \
     liblistensoundmodel2 \
     libmulawdec \
     libqtigef \
     libsmwrapper \
-    libsndmonitor \
-    libspkrprot \
-    libssrec \
     libsurround_3mic_proc \
     libwfdcommonutils_proprietary \
     libwfddisplayconfig_proprietary \
