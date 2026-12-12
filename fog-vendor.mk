@@ -712,7 +712,6 @@ PRODUCT_PACKAGES += \
     libasn1crt \
     libasn1crtx \
     libbase64 \
-    libbatching \
     libbitmlengine \
     libbtnv \
     libc++_shared \
@@ -746,8 +745,6 @@ PRODUCT_PACKAGES += \
     libdrmtime \
     libdsi_netctrl \
     libdsutils \
-    libgeofencing \
-    libgps.utils \
     libidl \
     libipebpsstriping \
     libjnihelper \
@@ -755,8 +752,6 @@ PRODUCT_PACKAGES += \
     libkeymasterdeviceutils \
     libkeymasterprovision \
     libkeymasterutils \
-    libloc_core \
-    liblocation_api \
     liblqe \
     libmctfengine_stub \
     libmdmdetect \
