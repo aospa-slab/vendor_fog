@@ -918,7 +918,6 @@ PRODUCT_PACKAGES += \
     dpmQmiMgr \
     dspservice \
     f2player \
-    hvdcp_opti \
     android.hardware.drm@1.3-service.widevine \
     android.hardware.gatekeeper@1.0-service-qti \
     android.hardware.keymaster@4.1-service-qti \
@@ -937,7 +936,6 @@ PRODUCT_PACKAGES += \
     imsqmidaemon \
     imsrcsd \
     init.qcom.sensors \
-    init.qti.chg_policy \
     irsc_util \
     ks \
     mi_thermald \
